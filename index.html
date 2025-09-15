@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#8A2BE2">
+    <title>OG Space</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+    <!-- Space Background Animation -->
+    <div id="space-background"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <span class="fw-bold">OG</span> Space
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#process">Process</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto hero-content">
+                    <h1 class="hero-title">Welcome to OG Space </h1>
+                    <p class="hero-subtitle">We create stunning websites, apps, and digital designs that help startups grow, attract customers, and build a powerful online presence.</p>
+                    <a href="#services" class="btn btn-custom btn-lg">Explore Our Universe</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-5">
+        <div class="container py-5">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="section-title animate">Our Services</h2>
+                    <p class="lead mb-5 animate">Transforming ideas into digital products with a perfect blend of creativity, technology, and innovation</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4 mb-4 animate">
+                    <div class="service-card text-center">
+                        <div class="service-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>Web Development</h3>
+                        <p>We build modern, responsive websites using the latest technologies, ensuring speed, security, and online visibility that grows your business.</p>
+                        <button class="btn btn-details" data-bs-toggle="modal" data-bs-target="#serviceModal1">View Details</button>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 animate">
+                    <div class="service-card text-center">
+                        <div class="service-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3>App Development</h3>
+                        <p>We develop scalable mobile apps for iOS and Android, combining speed, security, and functionality to deliver smooth, engaging user experiences.</p>
+                        <button class="btn btn-details" data-bs-toggle="modal" data-bs-target="#serviceModal2">View Details</button>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 animate">
+                    <div class="service-card text-center">
+                        <div class="service-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>UI/UX Design</h3>
+                        <p>We design user-focused digital experiences that blend creativity with usability, making every interaction simple, engaging, and visually impactful across devices.</p>
+                        <button class="btn btn-details" data-bs-toggle="modal" data-bs-target="#serviceModal3">View Details</button>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 animate">
+                    <div class="service-card text-center">
+                        <div class="service-icon">
+                            <i class="fas fa-pencil-alt"></i>
+                        </div>
+                        <h3>Digital Branding</h3>
+                        <p>Our branding solutions craft memorable logos, visuals, combining visuals, messaging, and strategies that help your business stand out, connect emotionally, and grow stronger online.</p>
+                        <button class="btn btn-details" data-bs-toggle="modal" data-bs-target="#serviceModal4">View Details</button>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 animate">
+                    <div class="service-card text-center">
+                        <div class="service-icon">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <h3>E-Commerce Solutions</h3>
+                        <p>We build secure, mobile-optimized e-commerce platforms with seamless checkout, smart product management, and new features that maximize sales growth.</p>
+                        <button class="btn btn-details" data-bs-toggle="modal" data-bs-target="#serviceModal5">View Details</button>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 animate">
+                    <div class="service-card text-center">
+                        <div class="service-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3>AI, Automation & Chatbots</h3>
+                        <p>We deliver AI-driven automation and chatbots that streamline workflows, enhance customer support, and provide personalized experiences that boost efficiency.</p>
+                        <button class="btn btn-details" data-bs-toggle="modal" data-bs-target="#serviceModal6">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="py-5 bg-dark">
+        <div class="container py-5">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="section-title animate">Our Process</h2>
+                    <p class="lead mb-5 animate">How we bring your digital vision to life</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4 animate">
+                    <div class="process-step">
+                        <span class="step-number">1</span>
+                        <div class="service-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3>Discovery</h3>
+                        <p>We begin by understanding your vision, goals, and target audience to create a solid foundation.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 animate">
+                    <div class="process-step">
+                        <span class="step-number">2</span>
+                        <div class="service-icon">
+                            <i class="fas fa-pencil-ruler"></i>
+                        </div>
+                        <h3>Design</h3>
+                        <p>Our designers create stunning visuals and intuitive user experiences tailored to your brand.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 animate">
+                    <div class="process-step">
+                        <span class="step-number">3</span>
+                        <div class="service-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Development</h3>
+                        <p>Our developers bring designs to life with clean, efficient code and cutting-edge technology.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 animate">
+                    <div class="process-step">
+                        <span class="step-number">4</span>
+                        <div class="service-icon">
+                            <i class="fas fa-test"></i>
+                        </div>
+                        <h3>Testing</h3>
+                        <p>We rigorously test every aspect to ensure flawless performance across all devices and platforms.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 animate">
+                    <div class="process-step">
+                        <span class="step-number">5</span>
+                        <div class="service-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3>Launch</h3>
+                        <p>We deploy your project to the world, ensuring a smooth and successful launch.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 animate">
+                    <div class="process-step">
+                        <span class="step-number">6</span>
+                        <div class="service-icon">
+                            <i class="fas fa-sync-alt"></i>
+                        </div>
+                        <h3>Support</h3>
+                        <p>We provide ongoing maintenance and support to keep your digital presence running smoothly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6 animate about-content">
+                    <h2 class="section-title text-start">About OG Space</h2>
+                    <p class="lead">We're a team of digital experts passionate about creating exceptional online experiences.</p>
+                    <p>Founded in 2023, OG Space has quickly established itself as a forward-thinking provider of digital services. Our mission is to help businesses of all sizes succeed in the digital landscape by providing high-quality, innovative solutions.</p>
+                    <p>We believe in the power of technology to transform businesses and create meaningful connections with audiences. Our team stays ahead of industry trends to deliver cutting-edge solutions that drive results.</p>
+                    <div class="mt-4">
+                        <a href="#contact" class="btn btn-custom">Get in Touch</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 animate">
+                    <div class="position-relative">
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="img-fluid rounded shadow" alt="Our Team">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-dark contact-section">
+        <div class="container py-5">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="section-title animate">Ready for Launch?</h2>
+                    <p class="lead mb-5 animate">Let's discuss how we can help propel your business to new heights</p>
+                </div>
+            </div>
+            
+            <!-- Enhanced Launch Section -->
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-10 animate">
+                    <div class="launch-container">
+                        <i class="fas fa-rocket rocket-icon"></i>
+                        <h3 class="mb-3">Start Your Project Today</h3>
+                        <p class="mb-4">Get a free consultation and project estimate with no obligations</p>
+                        <a href="#contact-form" class="btn btn-light btn-lg">Schedule a Call</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-8 animate">
+                    <div class="contact-form" id="contact-form">
+                        <form>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control" placeholder="Your Name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="email" class="form-control" placeholder="Your Email" required>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <input type="tel" class="form-control" placeholder="Phone Number">
+                                </div>
+                                <div class="col-md-6">
+                                    <select class="form-select" required>
+                                        <option value="" disabled selected>Interested Service</option>
+                                        <option>Web Development</option>
+                                        <option>App Development</option>
+                                        <option>UI/UX Design</option>
+                                        <option>Logo Design</option>
+                                        <option>Video Production</option>
+                                        <option>Digital Marketing</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <textarea class="form-control" rows="5" placeholder="Tell us about your project" required></textarea>
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-custom btn-lg w-100">Launch Project</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4 animate">
+                    <h4 class="mb-4">OG Space</h4>
+                    <p>Digital services to elevate your business to new heights. We create digital experiences that leave a lasting impression.</p>
+                </div>
+                <div class="col-lg-4 mb-4 animate">
+                    <h4 class="mb-4">Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt me-2"></i> 123 Space Avenue, Cosmos City</p>
+                    <p><i class="fas fa-phone me-2"></i> +1 (234) 567-8900</p>
+                    <p><i class="fas fa-envelope me-2"></i> info@ogspace.com</p>
+                </div>
+                <div class="col-lg-4 mb-4 animate">
+                    <h4 class="mb-4">Follow Us</h4>
+                    <div class="d-flex">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 bg-light">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2023 OG Space. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Service Modals -->
+
+    <!--Web development-->
+    <div class="modal fade" id="serviceModal1" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Web Development</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>A great website is the foundation of your digital presence. We design and build high-performance, scalable, and secure websites that not only look stunning but also deliver measurable results for your business.</p>
+                    <div class="service-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h6>Responsive Design</h6>
+                            <p>We ensure your website adapts beautifully across all devices — from desktops to tablets and smartphones. Every design is user-friendly, pixel-perfect, and optimized for accessibility.</p>
+                        </div>
+                    </div>
+                    <div class="service-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h6>Modern Technologies</h6>
+                            <p>Our developers use the latest frameworks, coding standards, and cloud solutions to create websites that are fast, secure, and future-ready — keeping you ahead of competitors.</p>
+                        </div>
+                    </div>
+                    <div class="service-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h6>Performance & Security</h6>
+                            <p>Speed matters. We deliver lightning-fast websites with strong security measures, protecting both your business and your customers’ data.</p>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-custom w-100 mt-3" data-bs-dismiss="modal">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<!--App development-->
+    <div class="modal fade" id="serviceModal2" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Web Development</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>A great website is the foundation of your digital presence. We design and build high-performance, scalable, and secure websites that not only look stunning but also deliver measurable results for your business.</p>
+                    <div class="service-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h6>Responsive Design</h6>
+                            <p>We ensure your website adapts beautifully across all devices — from desktops to tablets and smartphones. Every design is user-friendly, pixel-perfect, and optimized for accessibility.</p>
+                        </div>
+                    </div>
+                    <div class="service-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h6>Modern Technologies</h6>
+                            <p>Our developers use the latest frameworks, coding standards, and cloud solutions to create websites that are fast, secure, and future-ready — keeping you ahead of competitors.</p>
+                        </div>
+                    </div>
+                    <div class="service-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h6>Performance & Security</h6>
+                            <p>Speed matters. We deliver lightning-fast websites with strong security measures, protecting both your business and your customers’ data.</p>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-custom w-100 mt-3" data-bs-dismiss="modal">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<!--UI/UX-->
+    <div class="modal fade" id="serviceModal3" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Web Development</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>A great website is the foundation of your digital presence. We design and build high-performance, scalable, and secure websites that not only look stunning but also deliver measurable results for your business.</p>
+                    <div class="service-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h6>Responsive Design</h6>
+                            <p>We ensure your website adapts beautifully across all devices — from desktops to tablets and smartphones. Every design is user-friendly, pixel-perfect, and optimized for accessibility.</p>
+                        </div>
+                    </div>
+                    <div class="service-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h6>Modern Technologies</h6>
+                            <p>Our developers use the latest frameworks, coding standards, and cloud solutions to create websites that are fast, secure, and future-ready — keeping you ahead of competitors.</p>
+                        </div>
+                    </div>
+                    <div class="service-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h6>Performance & Security</h6>
+                            <p>Speed matters. We deliver lightning-fast websites with strong security measures, protecting both your business and your customers’ data.</p>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-custom w-100 mt-3" data-bs-dismiss="modal">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--digital br-->
+    <div class="modal fade" id="serviceModal4" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Web Development</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>A great website is the foundation of your digital presence. We design and build high-performance, scalable, and secure websites that not only look stunning but also deliver measurable results for your business.</p>
+                    <div class="service-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h6>Responsive Design</h6>
+                            <p>We ensure your website adapts beautifully across all devices — from desktops to tablets and smartphones. Every design is user-friendly, pixel-perfect, and optimized for accessibility.</p>
+                        </div>
+                    </div>
+                    <div class="service-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h6>Modern Technologies</h6>
+                            <p>Our developers use the latest frameworks, coding standards, and cloud solutions to create websites that are fast, secure, and future-ready — keeping you ahead of competitors.</p>
+                        </div>
+                    </div>
+                    <div class="service-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h6>Performance & Security</h6>
+                            <p>Speed matters. We deliver lightning-fast websites with strong security measures, protecting both your business and your customers’ data.</p>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-custom w-100 mt-3" data-bs-dismiss="modal">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<!--E-comm-->
+    <div class="modal fade" id="serviceModal5" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Web Development</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>A great website is the foundation of your digital presence. We design and build high-performance, scalable, and secure websites that not only look stunning but also deliver measurable results for your business.</p>
+                    <div class="service-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h6>Responsive Design</h6>
+                            <p>We ensure your website adapts beautifully across all devices — from desktops to tablets and smartphones. Every design is user-friendly, pixel-perfect, and optimized for accessibility.</p>
+                        </div>
+                    </div>
+                    <div class="service-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h6>Modern Technologies</h6>
+                            <p>Our developers use the latest frameworks, coding standards, and cloud solutions to create websites that are fast, secure, and future-ready — keeping you ahead of competitors.</p>
+                        </div>
+                    </div>
+                    <div class="service-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h6>Performance & Security</h6>
+                            <p>Speed matters. We deliver lightning-fast websites with strong security measures, protecting both your business and your customers’ data.</p>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-custom w-100 mt-3" data-bs-dismiss="modal">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<!--ai-->
+    <div class="modal fade" id="serviceModal6" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Web Development</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>A great website is the foundation of your digital presence. We design and build high-performance, scalable, and secure websites that not only look stunning but also deliver measurable results for your business.</p>
+                    <div class="service-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h6>Responsive Design</h6>
+                            <p>We ensure your website adapts beautifully across all devices — from desktops to tablets and smartphones. Every design is user-friendly, pixel-perfect, and optimized for accessibility.</p>
+                        </div>
+                    </div>
+                    <div class="service-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h6>Modern Technologies</h6>
+                            <p>Our developers use the latest frameworks, coding standards, and cloud solutions to create websites that are fast, secure, and future-ready — keeping you ahead of competitors.</p>
+                        </div>
+                    </div>
+                    <div class="service-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h6>Performance & Security</h6>
+                            <p>Speed matters. We deliver lightning-fast websites with strong security measures, protecting both your business and your customers’ data.</p>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-custom w-100 mt-3" data-bs-dismiss="modal">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Additional modals would follow the same pattern -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+     <script type="text/javascript" src="js/script.js"></script>
+</body>
+</html>
